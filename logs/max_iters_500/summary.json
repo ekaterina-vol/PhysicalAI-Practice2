@@ -1,0 +1,6 @@
+{
+  "mean_reward": 1003.7076416015625,
+  "iteration": 499,
+  "checkpoint": "model_499.pt",
+  "seconds": 1011.1402515300001
+}

@@ -1,0 +1,14 @@
+{
+  "experiment": "no_gripper",
+  "num_envs": 1024,
+  "max_iters": 1001,
+  "seed": 1,
+  "scales": {
+    "box_target": 8.0,
+    "gripper_box": 0.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 0.3
+  },
+  "learning_rate": 0.001,
+  "gpu": "Tesla T4"
+}

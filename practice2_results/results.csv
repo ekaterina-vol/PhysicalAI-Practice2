@@ -1,0 +1,6 @@
+﻿Эксперимент;Изменения в коде;Команда запуска;mean_reward;SR из 10;Время, с;Δ mean_reward;Δ SR из 10;Поведение
+baseline;"EXP_NAME = ""baseline"", NUM_ENVS = 1024, MAX_ITERS = 1001";;1306,16;10;1911,88;—;—;
+max_iters_500;"EXP_NAME = ""max_iters_500"", NUM_ENVS = 1024, MAX_ITERS = 500";;1003,71;1;1011,14;-302,45;-9;
+box_target_strong;"EXP_NAME = ""box_target_strong"", NUM_ENVS = 1024, MAX_ITERS = 1001 | env_cfg.reward_config.scales.box_target = 40.0";;2313,45;2;1900,23;1007,29;-8;
+qpos_strong;"EXP_NAME = ""qpos_strong"", NUM_ENVS = 1024, MAX_ITERS = 1001 | env_cfg.reward_config.scales.robot_target_qpos = 30.0";;4528,91;0;1625,41;3222,75;-10;
+no_gripper;"EXP_NAME = ""no_gripper"", NUM_ENVS = 1024, MAX_ITERS = 1001 | env_cfg.reward_config.scales.gripper_box = 0.0";;82,13;0;1633,34;-1224,03;-10;

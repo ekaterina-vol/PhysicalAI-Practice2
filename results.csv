@@ -1,0 +1,6 @@
+﻿Эксперимент;Изменения в коде;Команда обучения;mean_reward;Δ mean_reward;SR из 10;Δ SR, п.п.;Время, с;Поведение;Захватов из 10;Награда при оценке;Среднее расстояние, см
+baseline;"EXP_NAME = ""baseline"", NUM_ENVS = 1024, MAX_ITERS = 1001";;1306,16;—;10;0;1911,88;Все 10 захватов завершились доставкой;10;1398,46;1,73
+max_iters_500;"EXP_NAME = ""max_iters_500"", NUM_ENVS = 1024, MAX_ITERS = 500";;1003,71;-302,45;1;-90;1011,14;8 захватов, только в эпизоде 5 куб оказался у цели;8;1080,72;12,56
+box_target_strong;"EXP_NAME = ""box_target_strong"", NUM_ENVS = 1024, MAX_ITERS = 1001 | env_cfg.reward_config.scales.box_target = 40.0";;2313,45;+1007,29;2;-80;1900,23;9 захватов, успешны эпизоды 2 и 9;9;1035,51;13,45
+qpos_strong;"EXP_NAME = ""qpos_strong"", NUM_ENVS = 1024, MAX_ITERS = 1001 | env_cfg.reward_config.scales.robot_target_qpos = 30.0";;4528,91;+3222,75;0;-100;1625,41;Ни одного захвата, минимальная конечная ошибка 22,8 см;0;106,90;36,80
+no_gripper;"EXP_NAME = ""no_gripper"", NUM_ENVS = 1024, MAX_ITERS = 1001 | env_cfg.reward_config.scales.gripper_box = 0.0";;82,13;-1224,03;0;-100;1633,34;Ни одного захвата, среднее расстояние до цели 36,8 см;0;106,39;36,80
